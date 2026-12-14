@@ -9,7 +9,10 @@ ARG BEE_VERSION=2.8.0
 # ever takes the store-and-receipt branch. Non-deferred uploads then forward
 # forever and hang ~30s (defaultTTL) without ever replicating. A local dev cluster
 # wants every node to treat itself as publicly reachable. See issue #11.
-FROM golang:1.26 AS builder
+#
+# The Go version has to satisfy the go.mod of every Bee built here: the image
+# sets GOTOOLCHAIN=local, so an older Go fails instead of fetching a newer one.
+FROM golang:1.27 AS builder
 ARG BEE_VERSION
 RUN git clone --depth 1 --branch v${BEE_VERSION} https://github.com/ethersphere/bee.git /src
 WORKDIR /src
