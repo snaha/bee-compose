@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.1](https://github.com/snaha/bee-compose/compare/v0.3.0...v0.3.1) (2026-12-14)
+
+
+### Bug Fixes
+
+* build Bee with Go 1.27, which Bee 2.8.4 requires ([#35](https://github.com/snaha/bee-compose/issues/35)) ([68e32ed](https://github.com/snaha/bee-compose/commit/68e32ed364a1c4007bded6c142cf78e2b84db640))
+
 ## [0.3.0](https://github.com/snaha/bee-compose/compare/v0.2.0...v0.3.0) (2026-08-26)
 
 
